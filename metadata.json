@@ -1,0 +1,6 @@
+{
+  "name": "MAYA AI",
+  "description": "Futuristic Jarvis-style personal AI Android assistant with Hindi/Hinglish/English voice commands, accessibility screen automation, offline memory, and Gemini intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

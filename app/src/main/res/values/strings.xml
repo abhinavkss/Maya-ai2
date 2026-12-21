@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MAYA AI</string>
+    <string name="accessibility_service_label">MAYA AI Screen Control</string>
+    <string name="accessibility_service_description">Allows MAYA AI to perform voice-commanded actions only when you ask—reading visible UI elements, tapping buttons, scrolling, typing text, and navigating Back/Home. Sensitive actions like payments and deletions always require your confirmation. MAYA never secretly monitors your screen.</string>
+    <string name="notif_channel_wake_name">MAYA Wake Word Listener</string>
+    <string name="notif_channel_wake_desc">Shows when MAYA AI is actively listening for your wake word.</string>
+</resources>
